@@ -310,7 +310,7 @@
       "links": [
         {
           "t": "Tríade Letal (INEMA): EXEMPLOS com os kits de atendimento",
-          "href": "https://github.com/inematds/triade-letal/blob/main/EXEMPLOS.md",
+          "href": "https://github.com/linnoff88-dev/arckhe-triade-letal/blob/main/EXEMPLOS.md",
           "icone": "escudo"
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "t": "kit/injecao/ (página, agente falso, canário)",
-          "href": "https://github.com/inematds/loop-r-eng-seguranca-v72/tree/main/kit/injecao",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/tree/main/kit/injecao",
           "icone": "pasta"
         }
       ]

@@ -132,7 +132,7 @@
         {
           "rot": "Terminal · guarda.py, raio.mjs y colisao.mjs",
           "icone": "play",
-          "conteudo": "[ -d ~/projetos/inema-agent-runtime ] || git clone -q https://github.com/inematds/inema-agent-runtime ~/projetos/inema-agent-runtime\nbash ~/projetos/loop-r-eng-seguranca-v72/kit/hooks/provar-guarda.sh"
+          "conteudo": "[ -d ~/projetos/inema-agent-runtime ] || git clone -q https://github.com/linnoff88-dev/arckhe-inema-agent-runtime ~/projetos/inema-agent-runtime\nbash ~/projetos/loop-r-eng-seguranca-v72/kit/hooks/provar-guarda.sh"
         }
       ],
       "saida": {
@@ -287,17 +287,17 @@
         },
         {
           "t": "inema-agent-runtime: receta R7, guardia y panel",
-          "href": "https://github.com/inematds/inema-agent-runtime/blob/main/runtime/receitas/R7-guarda-e-painel.md",
+          "href": "https://github.com/linnoff88-dev/arckhe-inema-agent-runtime/blob/main/runtime/receitas/R7-guarda-e-painel.md",
           "icone": "escudo"
         },
         {
           "t": "Curso 3, Multiagente: aislamiento y colisión entre sesiones",
-          "href": "https://inematds.github.io/loop-r-eng-multiagente-v72/es/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-multiagente-v72/es/",
           "icone": "robo"
         },
         {
           "t": "kit/hooks/guarda.py",
-          "href": "https://github.com/inematds/loop-r-eng-seguranca-v72/blob/main/kit/hooks/guarda.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/blob/main/kit/hooks/guarda.py",
           "icone": "arquivo"
         }
       ]

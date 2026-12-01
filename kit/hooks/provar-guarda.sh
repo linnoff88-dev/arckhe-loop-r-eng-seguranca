@@ -44,5 +44,5 @@ if [ -f "$R/raio.mjs" ]; then
   caso "node $R/colisao.mjs pre" "sessão B edita o mesmo arquivo" "$(edit_json tests/test_x.py sessao-B)"
   caso "node $R/colisao.mjs pre" "sessão A edita de novo"          "$(edit_json tests/test_x.py sessao-A)"
 else
-  echo "(sem $R: clone https://github.com/inematds/inema-agent-runtime para ver raio e colisão)"
+  echo "(sem $R: clone https://github.com/linnoff88-dev/arckhe-inema-agent-runtime para ver raio e colisão)"
 fi

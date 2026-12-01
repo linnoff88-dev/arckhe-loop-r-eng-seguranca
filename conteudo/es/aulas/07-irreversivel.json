@@ -319,17 +319,17 @@
       "links": [
         {
           "t": "Curso 2, clase 6: el loop headless (loop-longrun.sh, flock, MemoryMax)",
-          "href": "https://inematds.github.io/loop-r-eng-execucao-longa-v72/es/aulas/headless/",
+          "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/es/aulas/headless/",
           "icone": "robo"
         },
         {
           "t": "inema-agent-runtime: receta R5, navegador con política",
-          "href": "https://github.com/inematds/inema-agent-runtime/blob/main/runtime/receitas/R5-navegador-com-politica.md",
+          "href": "https://github.com/linnoff88-dev/arckhe-inema-agent-runtime/blob/main/runtime/receitas/R5-navegador-com-politica.md",
           "icone": "escudo"
         },
         {
           "t": "kit/porta/porta.py",
-          "href": "https://github.com/inematds/loop-r-eng-seguranca-v72/blob/main/kit/porta/porta.py",
+          "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/blob/main/kit/porta/porta.py",
           "icone": "arquivo"
         }
       ]

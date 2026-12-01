@@ -1,7 +1,7 @@
 {
   "id": "loop-r-eng-seguranca-v72",
   "lang": "en",
-  "url": "https://inematds.github.io/loop-r-eng-seguranca-v72/en/",
+  "url": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-seguranca-v72/en/",
   "nome": "Autonomous Loop Security",
   "sub": "LOOP-R Engineering Track · course 4",
   "volta": {
@@ -13,9 +13,9 @@
     "t": "kit/ in the course repository",
     "texto": "Triad map, fake agent and canary, permission rules, hook guard, isolation proof, irreversible gate and audit. Free rehearsals, tested on 10/19/2026.",
     "link": "Open the kit/ folder on GitHub",
-    "href": "https://github.com/inematds/loop-r-eng-seguranca-v72/tree/main/kit"
+    "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/tree/main/kit"
   },
-  "rodape": "INEMA.CLUB · open and free content · INEMA Learning v7.2 format · LOOP-R Engineering Track, course 4 of 6 · <a href=\"https://eventos.inema.pro/loop-r-engenharia/\">eventos.inema.pro/loop-r-engenharia</a> · <a href=\"https://github.com/inematds/loop-r-eng-seguranca-v72/tree/main/kit\">course kit on GitHub</a> · <a href=\"https://inema.club/\">inema.club</a>",
+  "rodape": "ARCKHÉ · open and free content · INEMA Learning v7.2 format · LOOP-R Engineering Track, course 4 of 6 · <a href=\"https://eventos.inema.pro/loop-r-engenharia/\">eventos.inema.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/tree/main/kit\">course kit on GitHub</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">inema.club</a>",
   "videos": {},
   "inicio": {
     "kicker": "LOOP-R Engineering Track · course 4 of 6 · 8 lessons",

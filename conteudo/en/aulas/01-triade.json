@@ -85,7 +85,7 @@
             "Then the content: a reader with no data returns only structured fields (lesson 3)."
           ],
           "exemplo": {
-            "rot": "Rule from the Lethal Trifecta CHECKLIST (INEMA)",
+            "rot": "Rule from the Lethal Trifecta CHECKLIST (ARCKHÉ)",
             "texto": "The message destination is fixed in code, never a parameter the model fills in."
           }
         },
@@ -261,7 +261,7 @@
           "icone": "lupa"
         },
         {
-          "t": "Lethal Trifecta (INEMA): guide, CHECKLIST and inventario.py",
+          "t": "Lethal Trifecta (ARCKHÉ): guide, CHECKLIST and inventario.py",
           "href": "https://linnoff88-dev.github.io/arckhe-triade-letal/guia/",
           "icone": "escudo"
         },

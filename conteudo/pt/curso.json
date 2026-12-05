@@ -6,7 +6,7 @@
   "sub": "Formação LOOP-R Engenharia · curso 4",
   "volta": {
     "t": "Área LOOP-R Engenharia",
-    "href": "https://eventos.inema.pro/loop-r-engenharia/"
+    "href": "https://linnoff88-dev.github.io/arckhe-ai/"
   },
   "lado_card": {
     "rot": "O kit deste curso",
@@ -15,7 +15,7 @@
     "link": "Abrir a pasta kit/ no GitHub",
     "href": "https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/tree/main/kit"
   },
-  "rodape": "ARCKHÉ · conteúdo aberto e gratuito · formato INEMA Learning v7.2 · Formação LOOP-R Engenharia, curso 4 de 6 · <a href=\"https://eventos.inema.pro/loop-r-engenharia/\">eventos.inema.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/tree/main/kit\">kit do curso no GitHub</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">inema.club</a>",
+  "rodape": "ARCKHÉ · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · Formação LOOP-R Engenharia, curso 4 de 6 · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/">eventos.arckhé.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-loop-r-eng-seguranca-v72/tree/main/kit\">kit do curso no GitHub</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">arckhé.club</a>",
   "videos": {},
   "inicio": {
     "kicker": "Formação LOOP-R Engenharia · curso 4 de 6 · 8 aulas",
@@ -24,7 +24,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Ver a área da formação",
-      "href": "https://eventos.inema.pro/loop-r-engenharia/"
+      "href": "https://linnoff88-dev.github.io/arckhe-ai/"
     },
     "capa_alt": "Sala de servidores escura com um rack atrás de porta de vidro trancada por um cadeado pequeno.",
     "numeros": [

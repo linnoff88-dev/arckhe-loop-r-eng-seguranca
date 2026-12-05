@@ -1,13 +1,13 @@
 # SeguranÃ§a do Loop AutÃ´nomo â€” FormaÃ§Ã£o LOOP-R Engenharia (curso 4 de 6)
 
-Curso aberto e gratuito do ARCKHÉ no formato INEMA Learning v7.2, em portuguÃªs, inglÃªs e espanhol:
+Curso aberto e gratuito do ARCKHÉ no formato ARCKHÉ Learning v7.2, em portuguÃªs, inglÃªs e espanhol:
 **https://linnoff88-dev.github.io/arckhe-loop-r-eng-seguranca-v72/** Â· [EN](https://linnoff88-dev.github.io/arckhe-loop-r-eng-seguranca-v72/en/) Â· [ES](https://linnoff88-dev.github.io/arckhe-loop-r-eng-seguranca-v72/es/)
 
 Oito aulas para quem roda os prÃ³prios agentes (Claude Code ou Codex) em loop: trÃ­ade letal, Regra de Dois, injeÃ§Ã£o pelo conteÃºdo que o agente lÃª, permissÃµes por etapa, hooks de guarda, sandbox provado na sua mÃ¡quina, porta humana para o irreversÃ­vel e auditoria do loop. Tom defensivo: nada aqui ataca sistemas de terceiros; as demonstraÃ§Ãµes sÃ£o locais, com agente falso.
 
 ## O kit (`kit/`)
 
-Python 3 e bash; node sÃ³ para os hooks do [inema-agent-runtime](https://github.com/linnoff88-dev/arckhe-inema-agent-runtime). Todo ensaio roda sem chamar modelo. TrÃªs passos reais (`*/real.sh`) fazem uma chamada `claude -p` cada, pela sua assinatura.
+Python 3 e bash; node sÃ³ para os hooks do [arckhe-agent-runtime](https://github.com/linnoff88-dev/arckhe-arckhe-agent-runtime). Todo ensaio roda sem chamar modelo. TrÃªs passos reais (`*/real.sh`) fazem uma chamada `claude -p` cada, pela sua assinatura.
 
 | arquivo | aula | o que faz |
 |---|---|---|

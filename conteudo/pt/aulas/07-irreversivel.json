@@ -124,7 +124,7 @@
     {
       "tipo": "passos",
       "titulo": "Uma política real, anonimizada",
-      "sub": "Regras de ação irreversível do CLAUDE.md global de uma máquina INEMA, e lições que viraram regra.",
+      "sub": "Regras de ação irreversível do CLAUDE.md global de uma máquina ARCKHÉ, e lições que viraram regra.",
       "passos": [
         {
           "titulo": "Remover pede, cada vez",
@@ -323,8 +323,8 @@
           "icone": "robo"
         },
         {
-          "t": "inema-agent-runtime: receita R5, navegador com política",
-          "href": "https://github.com/linnoff88-dev/arckhe-inema-agent-runtime/blob/main/runtime/receitas/R5-navegador-com-politica.md",
+          "t": "arckhe-agent-runtime: receita R5, navegador com política",
+          "href": "https://github.com/linnoff88-dev/arckhe-arckhe-agent-runtime/blob/main/runtime/receitas/R5-navegador-com-politica.md",
           "icone": "escudo"
         },
         {

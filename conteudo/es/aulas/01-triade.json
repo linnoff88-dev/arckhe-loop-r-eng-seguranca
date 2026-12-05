@@ -85,7 +85,7 @@
             "Después, el contenido: un lector sin datos devuelve solo campos estructurados (clase 3)."
           ],
           "exemplo": {
-            "rot": "Regla del CHECKLIST de la Tríada Letal (INEMA)",
+            "rot": "Regla del CHECKLIST de la Tríada Letal (ARCKHÉ)",
             "texto": "El destino del mensaje es fijo en el código, nunca un parámetro que el modelo rellena."
           }
         },
@@ -261,7 +261,7 @@
           "icone": "lupa"
         },
         {
-          "t": "Tríada Letal (INEMA): guía, CHECKLIST e inventario.py",
+          "t": "Tríada Letal (ARCKHÉ): guía, CHECKLIST e inventario.py",
           "href": "https://linnoff88-dev.github.io/arckhe-triade-letal/guia/",
           "icone": "escudo"
         },

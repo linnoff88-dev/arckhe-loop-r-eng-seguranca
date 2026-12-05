@@ -27,7 +27,7 @@
     },
     {
       "icone": "escudo",
-      "t": "Teto por tipo de ação: a política do inema-agent-runtime"
+      "t": "Teto por tipo de ação: a política do arckhe-agent-runtime"
     }
   ],
   "hero_alt": "Painel de cartões de acesso coloridos pendurados em ganchos, alguns vazios, ao lado de uma leitora de cartão.",
@@ -77,12 +77,12 @@
           "detalhe": "A doc do Claude Code avalia deny, depois ask, depois allow; a primeira que casa decide. Um allow não abre exceção num deny. Deny e ask valem se qualquer subcomando casar, até dentro de $( ) ou de um for."
         }
       ],
-      "legenda": "Uma permissão \"sempre permitir\" nunca passa do teto da ação (POLITICA.md do inema-agent-runtime)."
+      "legenda": "Uma permissão \"sempre permitir\" nunca passa do teto da ação (POLITICA.md do arckhe-agent-runtime)."
     },
     {
       "tipo": "passos",
       "titulo": "O teto de cada ação",
-      "sub": "Da POLITICA.md do inema-agent-runtime (05/10/2026), resumida.",
+      "sub": "Da POLITICA.md do arckhe-agent-runtime (05/10/2026), resumida.",
       "passos": [
         {
           "titulo": "Ler: N4",
@@ -109,7 +109,7 @@
           ],
           "exemplo": {
             "rot": "Mesma escala, outro nome",
-            "texto": "A constituição dos agentes (INEMA) usa 3 faz sozinho, 2 faz e avisa, 1 propõe, 0 não toca."
+            "texto": "A constituição dos agentes (ARCKHÉ) usa 3 faz sozinho, 2 faz e avisa, 1 propõe, 0 não toca."
           }
         }
       ]
@@ -298,12 +298,12 @@
           "icone": "terminal"
         },
         {
-          "t": "inema-agent-runtime: POLITICA.md",
-          "href": "https://github.com/linnoff88-dev/arckhe-inema-agent-runtime/blob/main/runtime/POLITICA.md",
+          "t": "arckhe-agent-runtime: POLITICA.md",
+          "href": "https://github.com/linnoff88-dev/arckhe-arckhe-agent-runtime/blob/main/runtime/POLITICA.md",
           "icone": "escudo"
         },
         {
-          "t": "Constituição dos Agentes (INEMA): níveis de autonomia",
+          "t": "Constituição dos Agentes (ARCKHÉ): níveis de autonomia",
           "href": "https://linnoff88-dev.github.io/arckhe-constituicao-agentes/guia/",
           "icone": "arquivo"
         }
